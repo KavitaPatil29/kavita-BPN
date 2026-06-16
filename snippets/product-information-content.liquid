@@ -325,4 +325,34 @@
   body:has(#header-group #header-component[data-sticky-state='active']) .product-details.sticky-content--desktop {
     --sticky-header-offset: var(--header-height);
   }
+
+  /* PDP scoped overrides for BPN design */
+
+  /* Product details: tighter internal spacing for mobile */
+  @media screen and (max-width: 749px) {
+    .product-information .product-details > .group-block {
+      gap: 16px;
+    }
+
+    .product-information .product-information__media {
+      margin-inline: calc(var(--full-page-grid-margin) * -1);
+      width: auto;
+      min-width: auto;
+    }
+  }
+
+  /* Ensure buy buttons stack properly and take full width */
+  .product-information .product-form-buttons--stacked {
+    width: 100%;
+  }
+
+  /* Accordion styling within product details */
+  .product-information .accordion {
+    border-top: none;
+  }
+
+  /* Variant picker buttons alignment */
+  .product-information .variant-picker {
+    width: 100%;
+  }
 {% endstylesheet %}

@@ -62,4 +62,28 @@
   .product-media-container--zoomable.product-media-container--image {
     cursor: zoom-in;
   }
+
+  /* PDP media gallery overrides for BPN design */
+
+  /* Grid gap tightening for 2-column layout */
+  .media-gallery--grid .media-gallery__grid {
+    gap: 4px;
+  }
+
+  /* Ensure media items fill grid cells cleanly */
+  .media-gallery--grid .media-gallery__grid .product-media-container {
+    border-radius: 0;
+    overflow: hidden;
+  }
+
+  /* Mobile carousel: tighter controls spacing */
+  @media screen and (max-width: 749px) {
+    .media-gallery__mobile-controls {
+      padding-block: 8px;
+    }
+
+    media-gallery slideshow-component {
+      border-radius: 0;
+    }
+  }
 {% endstylesheet %}
